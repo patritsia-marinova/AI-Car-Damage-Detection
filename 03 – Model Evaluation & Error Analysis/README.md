@@ -96,20 +96,23 @@ Although the results demonstrate the potential of machine learning for vehicle d
 
 A potential application would be to support the initial sorting and assessment of insurance claims while maintaining human oversight and verification.
 
-## Next Steps – Sprint 3
+## Final Conclusion & Recommendations
 
-The next stage of the project will focus on improving the reliability of the existing classification model and extending the solution with **vehicle repair cost prediction**.
+This project demonstrated the potential of machine learning to classify visible vehicle damage from photographs and support motor insurance claims handling.
 
-The planned activities include:
+The final SVM model achieved **62.4% accuracy** on a balanced test set. Although the results demonstrate the feasibility of the classification approach, the evaluation identified several limitations that would need to be addressed before implementation in a real insurance environment.
 
-- Investigating potential data leakage by separating training and test data at photograph level rather than crop level.
-- Investigating alternative approaches to handling overlapping damage annotations.
-- Identifying and evaluating a suitable vehicle repair cost dataset.
-- Developing a regression model and comparing its performance against a simple baseline, such as the average repair cost per damage category.
-- Integrating damage classification and repair cost estimation into a working prototype.
-- Allowing users to upload a vehicle photograph and manually select the damaged region.
-- Gathering stakeholder feedback to evaluate the potential usefulness of the solution within motor insurance claims handling.
+Based on the findings, recommendations for potential future development include:
 
-The final objective is to develop a working proof of concept that provides both a predicted damage category and an estimated repair cost, supporting the initial assessment of motor insurance claims.
+- Separating training and test data at photograph level to prevent potential data leakage.
+- Improving the handling of overlapping damage annotations.
+- Exploring more advanced image classification techniques, such as Convolutional Neural Networks (CNNs).
+- Evaluating model performance using real insurance claim photographs.
+- Maintaining human oversight when using AI-generated predictions in insurance processes.
 
+These recommendations represent potential opportunities for future development and are outside the scope of this completed project.
+
+Throughout this project, I gained practical experience in translating a business problem into a machine learning task, developing and comparing classification models, evaluating their performance, and investigating their limitations through statistical and visual analysis.
+
+**Project Status: Completed**
 **Project Status: Sprint 2 Completed – Further Development Planned**
